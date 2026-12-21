@@ -1,0 +1,185 @@
+/* ============================================================
+   全局样式 —— 基于 YOLOv8 的鱼类目标检测与识别系统
+   ============================================================ */
+:root {
+  --brand: #2E86DE;
+  --brand-deep: #1b5fa8;
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --text: #1f2d3d;
+  --text-sub: #6b7c93;
+  --border: #e6ecf3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 顶部渐变标题栏 */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  padding: 0 24px;
+  background: linear-gradient(90deg, #1b5fa8 0%, #2E86DE 55%, #45AAF2 100%);
+  color: #fff;
+  box-shadow: 0 2px 12px rgba(43, 96, 168, 0.25);
+}
+
+.app-header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.app-header .logo .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #7ee2a8;
+  box-shadow: 0 0 8px #7ee2a8;
+}
+
+.app-header .meta {
+  font-size: 13px;
+  opacity: 0.92;
+}
+
+.app-aside {
+  background: #ffffff;
+  border-right: 1px solid var(--border);
+}
+
+.page {
+  padding: 18px 20px 32px;
+}
+
+.page-title {
+  margin: 0 0 4px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.page-desc {
+  margin: 0 0 16px;
+  font-size: 13px;
+  color: var(--text-sub);
+}
+
+/* 统计小卡片 */
+.stat-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 18px;
+  height: 100%;
+  transition: 0.2s;
+}
+
+.stat-card:hover {
+  box-shadow: 0 6px 18px rgba(46, 134, 222, 0.12);
+  transform: translateY(-2px);
+}
+
+.stat-card .label {
+  font-size: 13px;
+  color: var(--text-sub);
+}
+
+.stat-card .value {
+  margin-top: 6px;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--brand-deep);
+  line-height: 1.2;
+}
+
+.stat-card .value small {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-sub);
+  margin-left: 4px;
+}
+
+/* 面板 */
+.panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.panel + .panel {
+  margin-top: 16px;
+}
+
+.panel-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.panel-title::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 15px;
+  border-radius: 2px;
+  background: var(--brand);
+}
+
+/* 检测结果图片容器 */
+.image-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+  background: repeating-conic-gradient(#f0f4f9 0% 25%, #ffffff 0% 50%) 50% / 20px 20px;
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.image-box img {
+  max-width: 100%;
+  max-height: 460px;
+  display: block;
+}
+
+.empty-tip {
+  color: #9aa8bb;
+  font-size: 13px;
+  text-align: center;
+  line-height: 1.9;
+}
+
+.mono {
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 12px;
+}
+
+.el-table .cell {
+  font-size: 13px;
+}
